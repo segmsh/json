@@ -1,0 +1,21 @@
+{
+  "links": [
+    {
+      "url": "https://about.google/?hl=en",
+      "text": "About Google",
+      "required": true
+    },
+    {
+      "url": "https://policies.google.com/terms?hl=en",
+      "text": {
+        "label": "Terms",
+        "note": "Opens in a new tab"
+      }
+    }
+  ],
+  "help": {
+    "url": "https://support.google.com/?hl=en",
+    "text": "Help"
+  },
+  "selectLang": "Select your preferred language"
+}
