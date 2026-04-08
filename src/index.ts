@@ -9,7 +9,7 @@ import {
   root,
   segment,
   visitParents,
-  hash,
+  id,
 } from "@segmsh/core";
 
 function flatten(
@@ -74,7 +74,7 @@ export default class JsonProcessor implements Processor {
 
     const rows = Object.keys(flat).map((key) => {
       const text = String(flat[key]);
-      const segId = hash(key);
+      const segId = id(key);
       segments.push({ id: segId, text });
       return element("tr", element("td", key), element("td", [segment(segId)]));
     });
